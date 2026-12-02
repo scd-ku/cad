@@ -8364,7 +8364,13 @@ if (typeof module !== "undefined" && module.exports) module.exports = FF2;
 
     const cp = document.createElement("div");
     cp.className = "scd-copyright";
-    cp.textContent = "© Science Comunication Laboratory, Kagawa University";
+    const creditLink = document.createElement("a");
+    creditLink.href = "https://www.eng.kagawa-u.ac.jp/~osaki/";
+    creditLink.target = "_blank";
+    creditLink.rel = "noopener noreferrer";
+    creditLink.textContent = "Science Communication Laboratory";
+    creditLink.style.cssText = "color:inherit;text-decoration:inherit;pointer-events:auto;cursor:pointer";
+    cp.append("© ", creditLink, ", Kagawa University");
     document.body.appendChild(cp);
     return true;
   };
