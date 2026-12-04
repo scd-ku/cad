@@ -36,3 +36,9 @@ Science Communication Design Laboratory, Kagawa University
 
 Third-party software, libraries, data, fonts, images, maps, and other external
 materials remain subject to their respective licenses and terms.
+
+## Scope and third-party rights (2026-12-04)
+
+MIT applies only to original code, and CC BY 4.0 only to original documentation and educational materials, in each case to which the Laboratory holds the necessary rights. The bundled third-party code and font data are not covered by the Laboratory's MIT/CC grants. In particular, the HTML embeds MgOpen font license text and SIL OFL 1.1 font license text. Preserve these notices, audit all bundled components and font names/versions, and treat referenced engineering and braille source materials and external QR service separately. User CAD models and imports are excluded.
+
+No whole-application reuse clearance is asserted. This notice does not withdraw previously valid grants.
